@@ -1,0 +1,11 @@
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\bin\Debug\net8.0\ImagePluginFramework.deps.json
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\bin\Debug\net8.0\ImagePluginFramework.dll
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\bin\Debug\net8.0\ImagePluginFramework.pdb
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\obj\Debug\net8.0\ImagePluginFramework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\obj\Debug\net8.0\ImagePluginFramework.AssemblyInfoInputs.cache
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\obj\Debug\net8.0\ImagePluginFramework.AssemblyInfo.cs
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\obj\Debug\net8.0\ImagePluginFramework.csproj.CoreCompileInputs.cache
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\obj\Debug\net8.0\ImagePluginFramework.dll
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\obj\Debug\net8.0\refint\ImagePluginFramework.dll
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\obj\Debug\net8.0\ImagePluginFramework.pdb
+C:\Users\varda\source\repos\ImagePluginFramework\ImagePluginFramework\obj\Debug\net8.0\ref\ImagePluginFramework.dll

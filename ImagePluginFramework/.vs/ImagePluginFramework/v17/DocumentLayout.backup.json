@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B3E9B0D-5511-4A21-B62E-DD6759009CB6}|ImagePluginFrameworkTest\\ImagePluginFrameworkTest.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframeworktest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B3E9B0D-5511-4A21-B62E-DD6759009CB6}|ImagePluginFrameworkTest\\ImagePluginFrameworkTest.csproj|solutionrelative:imagepluginframeworktest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\effects\\blureffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\effects\\blureffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\effects\\grayscaleeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\effects\\grayscaleeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\effects\\resizeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\effects\\resizeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\interfaces\\ieffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\interfaces\\ieffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\services\\pluginregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\services\\pluginregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\services\\imageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\services\\imageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\models\\effectconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\models\\effectconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\plugins.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\plugins.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|c:\\users\\varda\\source\\repos\\imagepluginframework\\imagepluginframework\\imagepluginframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E65274EE-5827-4C55-828D-5BC420E83FA2}|ImagePluginFramework\\ImagePluginFramework.csproj|solutionrelative:imagepluginframework\\imagepluginframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEffect.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Interfaces\\IEffect.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Interfaces\\IEffect.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Interfaces\\IEffect.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Interfaces\\IEffect.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:28:19.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PluginRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Services\\PluginRegistry.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Services\\PluginRegistry.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Services\\PluginRegistry.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Services\\PluginRegistry.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:25:46.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Program.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Program.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Program.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:23:29.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Models\\Image.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Models\\Image.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Models\\Image.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Models\\Image.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:24:14.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResizeEffect.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Effects\\ResizeEffect.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Effects\\ResizeEffect.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Effects\\ResizeEffect.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Effects\\ResizeEffect.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:27:02.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GrayscaleEffect.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Effects\\GrayscaleEffect.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Effects\\GrayscaleEffect.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Effects\\GrayscaleEffect.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Effects\\GrayscaleEffect.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:27:40.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlurEffect.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Effects\\BlurEffect.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Effects\\BlurEffect.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Effects\\BlurEffect.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Effects\\BlurEffect.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:27:13.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFrameworkTest\\Program.cs",
+              "RelativeDocumentMoniker": "ImagePluginFrameworkTest\\Program.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFrameworkTest\\Program.cs*",
+              "RelativeToolTip": "ImagePluginFrameworkTest\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:39:33.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ImageProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Services\\ImageProcessor.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Services\\ImageProcessor.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Services\\ImageProcessor.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Services\\ImageProcessor.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:26:05.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EffectConfig.cs",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Models\\EffectConfig.cs",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\Models\\EffectConfig.cs",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\Models\\EffectConfig.cs*",
+              "RelativeToolTip": "ImagePluginFramework\\Models\\EffectConfig.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:24:26.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "plugins.json",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\plugins.json",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\plugins.json",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\plugins.json",
+              "RelativeToolTip": "ImagePluginFramework\\plugins.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T13:24:05.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ImagePluginFramework",
+              "DocumentMoniker": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\ImagePluginFramework.csproj",
+              "RelativeDocumentMoniker": "ImagePluginFramework\\ImagePluginFramework.csproj",
+              "ToolTip": "C:\\Users\\varda\\source\\repos\\ImagePluginFramework\\ImagePluginFramework\\ImagePluginFramework.csproj",
+              "RelativeToolTip": "ImagePluginFramework\\ImagePluginFramework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-20T12:39:38.549Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

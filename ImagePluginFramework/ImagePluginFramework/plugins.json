@@ -1,0 +1,11 @@
+﻿//{
+//  "Resize": "ImagePluginFramework.Effects.ResizeEffect, ImagePluginFramework",
+//  "Blur": "ImagePluginFramework.Effects.BlurEffect, ImagePluginFramework",
+//  "Grayscale": "ImagePluginFramework.Effects.GrayscaleEffect, ImagePluginFramework"
+//}
+
+{
+  "Resize": "ImagePluginFramework.Effects.ResizeEffect",
+  "Blur": "ImagePluginFramework.Effects.BlurEffect",
+  "Grayscale": "ImagePluginFramework.Effects.GrayscaleEffect"
+}

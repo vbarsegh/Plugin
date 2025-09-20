@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ImagePluginFrameworkTest/1.0.0": {
+        "dependencies": {
+          "ImagePluginFramework": "1.0.0"
+        },
+        "runtime": {
+          "ImagePluginFrameworkTest.dll": {}
+        }
+      },
+      "ImagePluginFramework/1.0.0": {
+        "runtime": {
+          "ImagePluginFramework.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ImagePluginFrameworkTest/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ImagePluginFramework/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
